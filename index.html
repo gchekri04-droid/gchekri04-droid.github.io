@@ -209,8 +209,8 @@ footer { font: .78rem var(--mono); color: #5f7a6b; border-top: 1px solid var(--l
     <ol class="tl">
       <li><div class="glass"><h3>IT/OT integration for a new aseptic filling line <span class="now">● NOW</span></h3><p>Supporting a fill/finish expansion that adds new aseptic vial-filling capacity. The work sits between the control systems (PLC, SCADA) and the plant IT network: making automation systems connect correctly and meet GMP requirements before the first batch.</p></div></li>
       <li><div class="glass"><h3>Learning robot cells: FANUC CRX, Universal Robots and EOAT</h3><p>Building a personal engineering knowledge base on collaborative robot cells: frames and TCP, payload, end-of-arm tooling (pneumatic, vacuum and electric grippers), PLC-robot handshakes and PROFINET. Working through a simulator-first plan in URSim toward a pick-and-place cell with grip verification and fault drills.</p></div></li>
-      <li><div class="glass"><h3>AlarmLens: an alarm-management analyzer</h3><p>Built and tested a Python tool that scores SCADA alarm logs against ISA-18.2 style benchmarks, finds chattering, stale, flood and consequential alarms, measures operator response, and proves improvements with a before/after comparison. Runs as a drag-and-drop Windows app.</p></div></li>
-      <li><div class="glass"><h3>VEXOR: an offline AI assistant</h3><p>Built a voice-enabled desktop assistant on a local language model, then debugged it on real Windows hardware: isolated a frozen-reply fault to the speech engine and replaced it with a separate process. Added document question-answering (retrieval-augmented generation) that cites its sources, a private long-term memory that refuses to store secrets, and reminders and timers that understand plain phrases like “remind me at 3:30 pm to call back”.</p></div></li>
+      <li><div class="glass"><h3>AlarmLens: an alarm-management analyzer</h3><p>Built and tested a Python tool that scores SCADA alarm logs against ISA-18.2 style benchmarks, finds chattering, stale, flood and consequential alarms, measures operator response, and proves improvements with a before/after comparison. Runs as a drag-and-drop Windows app that can watch an export folder and saves Excel and PDF reports, with automated tests on Windows and Linux on every change.</p></div></li>
+      <li><div class="glass"><h3>VEXOR: an offline AI assistant</h3><p>Built a voice-enabled desktop assistant on a local language model, then debugged it on real Windows hardware: isolated a frozen-reply fault to the speech engine and replaced it with a separate process. Added document question-answering (retrieval-augmented generation) that cites its sources, a private long-term memory that refuses to store secrets, and reminders and timers that understand plain phrases like “remind me at 3:30 pm to call back” and keep running in the background. Automated tests run on Windows and Linux on every change.</p></div></li>
       <li><div class="glass"><h3>A rules-based trading system</h3><p>Backtested a dozen strategies in Python, kept only what the evidence supported, and automated the rest behind hard limits and fail-safe interlocks.</p></div></li>
       <li><div class="glass"><h3>Hands-on PLC work</h3><p>Completed a six-month PLC project on a food production line during my electronics engineering studies.</p></div></li>
     </ol>
@@ -237,7 +237,7 @@ footer { font: .78rem var(--mono); color: #5f7a6b; border-top: 1px solid var(--l
           <ul class="tags" aria-label="Built with"><li>Python</li><li>pandas</li><li>ISA-18.2</li><li>Ollama</li></ul>
         </div>
         <div class="project-body">
-          <p>An alarm-management analyzer for SCADA alarm logs. It reads a CSV export and measures the alarm system against ISA-18.2 / EEMUA 191 style benchmarks. The one-page report shows bad actors, chattering and stale alarms, flood episodes, consequential alarm pairs and the priority mix, with prioritized rationalization actions. A before/after mode proves whether the fixes worked. An optional summary comes from an offline AI model, so no plant data leaves the PC.</p>
+          <p>An alarm-management analyzer for SCADA alarm logs. It reads a CSV export and measures the alarm system against ISA-18.2 / EEMUA 191 style benchmarks. The one-page report shows bad actors, chattering and stale alarms, flood episodes, consequential alarm pairs and the priority mix, with prioritized rationalization actions. A before/after mode proves whether the fixes worked. It can watch the folder your exports land in and analyze each new log on its own, and every report is also saved as an Excel workbook and a PDF to share. An optional summary comes from an offline AI model, so no plant data leaves the PC.</p>
           <div class="feat">
             <div><b>8 alarm KPIs</b><span>Alarms per day and per 10 min, time in flood, top-10 share, more</span></div>
             <div><b>Finds bad actors</b><span>Chattering, stale and flood-causing tags</span></div>
@@ -245,6 +245,8 @@ footer { font: .78rem var(--mono); color: #5f7a6b; border-top: 1px solid var(--l
             <div><b>Consequential alarms</b><span>Pairs where one alarm almost always follows another: suppression and first-out candidates</span></div>
             <div><b>Before / after proof</b><span>Compares two logs KPI by KPI and shows what improved and what got worse</span></div>
             <div><b>Drop and analyze</b><span>Drag in any SCADA CSV export; columns are auto-detected</span></div>
+            <div><b>Watches a folder</b><span>Analyzes each new export once it has finished saving</span></div>
+            <div><b>Excel &amp; PDF reports</b><span>One sheet per table, plus a printable PDF to send</span></div>
           </div>
 <pre class="term" aria-label="Example AlarmLens before and after comparison on sample data"><span class="c"># two fictional 7-day logs from the same filling line</span>
 <span class="u">&gt;</span> python -m alarmlens compare before.csv after.csv
@@ -264,7 +266,7 @@ footer { font: .78rem var(--mono); color: #5f7a6b; border-top: 1px solid var(--l
           <div class="feat">
             <div><b>Ask my documents</b><span>Answers from your own PDFs and notes, cites file and page, says so when it isn't there</span></div>
             <div><b>Memory</b><span>Remembers notes you give it, kept on your PC, refuses passwords and codes</span></div>
-            <div><b>Reminders &amp; timers</b><span>“Remind me at 3:30 pm to…”, “timer 10 minutes”; survive restarts</span></div>
+            <div><b>Reminders &amp; timers</b><span>“Remind me at 3:30 pm to…”, “timer 10 minutes”; can start with Windows so they still ring</span></div>
             <div><b>Offline AI</b><span>Local Llama model through Ollama</span></div>
             <div><b>Voice in &amp; out</b><span>Push-to-talk, spoken replies</span></div>
             <div><b>PC control</b><span>Apps, folders, sites, web search</span></div>
