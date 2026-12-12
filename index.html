@@ -210,7 +210,7 @@ footer { font: .78rem var(--mono); color: #5f7a6b; border-top: 1px solid var(--l
       <li><div class="glass"><h3>IT/OT integration for a new aseptic filling line <span class="now">● NOW</span></h3><p>Supporting a fill/finish expansion that adds new aseptic vial-filling capacity. The work sits between the control systems (PLC, SCADA) and the plant IT network: making automation systems connect correctly and meet GMP requirements before the first batch.</p></div></li>
       <li><div class="glass"><h3>Learning robot cells: FANUC CRX, Universal Robots and EOAT</h3><p>Building a personal engineering knowledge base on collaborative robot cells: frames and TCP, payload, end-of-arm tooling (pneumatic, vacuum and electric grippers), PLC-robot handshakes and PROFINET. Working through a simulator-first plan in URSim toward a pick-and-place cell with grip verification and fault drills.</p></div></li>
       <li><div class="glass"><h3>AlarmLens: an alarm-management analyzer</h3><p>Built and tested a Python tool that scores SCADA alarm logs against ISA-18.2 style benchmarks, finds chattering, stale, flood and consequential alarms, measures operator response, and proves improvements with a before/after comparison. Runs as a drag-and-drop Windows app.</p></div></li>
-      <li><div class="glass"><h3>VEXOR: an offline AI assistant</h3><p>Built a voice-enabled desktop assistant on a local language model, then debugged it on real Windows hardware: isolated a frozen-reply fault to the speech engine and replaced it with a separate process. Added document question-answering (retrieval-augmented generation) that cites its sources, and a private long-term memory that refuses to store secrets.</p></div></li>
+      <li><div class="glass"><h3>VEXOR: an offline AI assistant</h3><p>Built a voice-enabled desktop assistant on a local language model, then debugged it on real Windows hardware: isolated a frozen-reply fault to the speech engine and replaced it with a separate process. Added document question-answering (retrieval-augmented generation) that cites its sources, a private long-term memory that refuses to store secrets, and reminders and timers that understand plain phrases like “remind me at 3:30 pm to call back”.</p></div></li>
       <li><div class="glass"><h3>A rules-based trading system</h3><p>Backtested a dozen strategies in Python, kept only what the evidence supported, and automated the rest behind hard limits and fail-safe interlocks.</p></div></li>
       <li><div class="glass"><h3>Hands-on PLC work</h3><p>Completed a six-month PLC project on a food production line during my electronics engineering studies.</p></div></li>
     </ol>
@@ -260,10 +260,11 @@ footer { font: .78rem var(--mono); color: #5f7a6b; border-top: 1px solid var(--l
           <ul class="tags" aria-label="Built with"><li>Python</li><li>Tkinter</li><li>Ollama</li><li>RAG</li></ul>
         </div>
         <div class="project-body">
-          <p>A free desktop AI assistant for Windows. It runs a local language model, so it works offline with no API costs. It answers questions from your own documents with the page cited, remembers what you tell it, and handles voice, PC commands and Git help.</p>
+          <p>A free desktop AI assistant for Windows. It runs a local language model, so it works offline with no API costs. It answers questions from your own documents with the page cited, remembers what you tell it, sets reminders and timers, and handles voice, PC commands and Git help.</p>
           <div class="feat">
             <div><b>Ask my documents</b><span>Answers from your own PDFs and notes, cites file and page, says so when it isn't there</span></div>
             <div><b>Memory</b><span>Remembers notes you give it, kept on your PC, refuses passwords and codes</span></div>
+            <div><b>Reminders &amp; timers</b><span>“Remind me at 3:30 pm to…”, “timer 10 minutes”; survive restarts</span></div>
             <div><b>Offline AI</b><span>Local Llama model through Ollama</span></div>
             <div><b>Voice in &amp; out</b><span>Push-to-talk, spoken replies</span></div>
             <div><b>PC control</b><span>Apps, folders, sites, web search</span></div>
@@ -271,6 +272,8 @@ footer { font: .78rem var(--mono); color: #5f7a6b; border-top: 1px solid var(--l
           </div>
 <pre class="term" aria-label="Example VEXOR session"><span class="u">You:</span> remember that I prefer Python examples
 <span class="k">VEXOR:</span> Got it. I'll remember: I prefer Python examples.  <span class="c"># saved on this PC</span>
+<span class="u">You:</span> remind me at 3:30 pm to call the vendor
+<span class="k">VEXOR:</span> OK, at 3:30 PM I'll remind you to call the vendor.
 <span class="u">You:</span> docs: what torque does the capper use?
 <span class="k">VEXOR:</span> 12 inch-pounds for 20 mm caps [1].
        <span class="c">Sources: [1] capper-manual.pdf, page 2  # fictional manual</span>
